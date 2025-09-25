@@ -1,12 +1,12 @@
-import React from 'react'
+import React from "react";
+import Hero from "./Article/Hero";
 
 const Article = () => {
-  return (
-    <div>
+    return (
+        <div>
+            <Hero />
+        </div>
+    );
+};
 
-    </div>
-  )
-}
-
-export default Article
-
+export default Article;
